@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.6.3] - 2026-12-04
+
+### Changed
+- Updated Interface version to 120107 for WoW 12.1.7 (WoW: Forever stays on 16001)
+
 ## [1.6.2] - 2026-11-04
 
 ### Added
